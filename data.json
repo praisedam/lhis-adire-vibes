@@ -602,7 +602,7 @@
   },
   {
    "id": "d1794761950114",
-   "name": "Yemi Akinola",
+   "name": "Yemi Oyeyilola",
    "amount": 100000,
    "ts": 17947620504104
   },
@@ -611,6 +611,18 @@
    "name": "Prof. Idongesit Eshiet",
    "amount": 50000,
    "ts": 17947620504105
+  },
+  {
+   "id": "d1794761950116",
+   "name": "Mr Okoro",
+   "amount": 200000,
+   "ts": 17947620504106
+  },
+  {
+   "id": "d1794761950117",
+   "name": "Jesuloba",
+   "amount": 200000,
+   "ts": 17947620504107
   }
  ]
 }
