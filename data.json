@@ -18,7 +18,14 @@
    "group": "both",
    "pending": false,
    "ts": 1,
-   "quotes": []
+   "quotes": [],
+   "cat": "Entertainment & media",
+   "payments": [
+    {
+     "amt": 200000,
+     "note": "D.J"
+    }
+   ]
   },
   {
    "id": "s03",
@@ -28,7 +35,14 @@
    "group": "adults",
    "pending": false,
    "ts": 2,
-   "quotes": []
+   "quotes": [],
+   "cat": "Entertainment & media",
+   "payments": [
+    {
+     "amt": 250000,
+     "note": "M.C for adults"
+    }
+   ]
   },
   {
    "id": "s04",
@@ -38,7 +52,14 @@
    "group": "both",
    "pending": false,
    "ts": 4,
-   "quotes": []
+   "quotes": [],
+   "cat": "Entertainment & media",
+   "payments": [
+    {
+     "amt": 235000,
+     "note": "Media"
+    }
+   ]
   },
   {
    "id": "s06",
@@ -48,7 +69,14 @@
    "group": "both",
    "pending": false,
    "ts": 8,
-   "quotes": []
+   "quotes": [],
+   "cat": "Food & drinks",
+   "payments": [
+    {
+     "amt": 598050,
+     "note": "Drinks"
+    }
+   ]
   },
   {
    "id": "s07",
@@ -58,7 +86,30 @@
    "group": "both",
    "pending": false,
    "ts": 11,
-   "quotes": []
+   "quotes": [],
+   "cat": "Rentals & setup",
+   "payments": [
+    {
+     "amt": 618000,
+     "note": "Viv Rental"
+    },
+    {
+     "amt": 333250,
+     "note": "Jayplus Rental"
+    },
+    {
+     "amt": 87000,
+     "note": "Rental for teenagers"
+    },
+    {
+     "amt": 227800,
+     "note": "Black rug, red carpet, barricade and transportation"
+    },
+    {
+     "amt": 190000,
+     "note": "Viv Rental logistics"
+    }
+   ]
   },
   {
    "id": "s08",
@@ -68,7 +119,22 @@
    "group": "both",
    "pending": false,
    "ts": 12,
-   "quotes": []
+   "quotes": [],
+   "cat": "Rentals & setup",
+   "payments": [
+    {
+     "amt": 500000,
+     "note": "Decoration for adults"
+    },
+    {
+     "amt": 100000,
+     "note": "2 backdrops at ₦50,000 each"
+    },
+    {
+     "amt": 37000,
+     "note": "Teenager decoration"
+    }
+   ]
   },
   {
    "id": "s09",
@@ -78,7 +144,14 @@
    "group": "both",
    "pending": false,
    "ts": 5,
-   "quotes": []
+   "quotes": [],
+   "cat": "Food & drinks",
+   "payments": [
+    {
+     "amt": 1575850,
+     "note": "Food"
+    }
+   ]
   },
   {
    "id": "s10",
@@ -88,7 +161,14 @@
    "group": "both",
    "pending": false,
    "ts": 7,
-   "quotes": []
+   "quotes": [],
+   "cat": "Food & drinks",
+   "payments": [
+    {
+     "amt": 1240500,
+     "note": "Small chops"
+    }
+   ]
   },
   {
    "id": "s11",
@@ -99,7 +179,14 @@
    "pending": false,
    "ts": 13,
    "quotes": [],
-   "desc": "Bouncing castles, games, music and fun characters, 12 noon to 5pm."
+   "desc": "Bouncing castles, games, music and fun characters, 12 noon to 5pm.",
+   "cat": "Kids",
+   "payments": [
+    {
+     "amt": 1110000,
+     "note": "Children’s entertainment"
+    }
+   ]
   },
   {
    "id": "s12",
@@ -109,7 +196,14 @@
    "group": "both",
    "pending": false,
    "ts": 10,
-   "quotes": []
+   "quotes": [],
+   "cat": "Food & drinks",
+   "payments": [
+    {
+     "amt": 1417000,
+     "note": "Cow"
+    }
+   ]
   },
   {
    "id": "s13",
@@ -119,7 +213,14 @@
    "group": "adults",
    "pending": false,
    "ts": 9,
-   "quotes": []
+   "quotes": [],
+   "cat": "Food & drinks",
+   "payments": [
+    {
+     "amt": 395000,
+     "note": "Asun and goat"
+    }
+   ]
   },
   {
    "id": "s19",
@@ -130,7 +231,14 @@
    "pending": false,
    "ts": 15,
    "quotes": [],
-   "desc": "120 kids at ₦3,000 each."
+   "desc": "120 kids at ₦3,000 each.",
+   "cat": "Kids",
+   "payments": [
+    {
+     "amt": 426000,
+     "note": "Gifts for kids"
+    }
+   ]
   },
   {
    "id": "s20",
@@ -140,7 +248,14 @@
    "group": "adults",
    "pending": false,
    "ts": 3,
-   "quotes": []
+   "quotes": [],
+   "cat": "Entertainment & media",
+   "payments": [
+    {
+     "amt": 100000,
+     "note": "Karaoke"
+    }
+   ]
   },
   {
    "id": "s21",
@@ -150,7 +265,14 @@
    "group": "both",
    "pending": false,
    "ts": 16,
-   "quotes": []
+   "quotes": [],
+   "cat": "Food & drinks",
+   "payments": [
+    {
+     "amt": 15000,
+     "note": "Ice"
+    }
+   ]
   },
   {
    "id": "s22",
@@ -160,7 +282,18 @@
    "group": "both",
    "pending": false,
    "ts": 17,
-   "quotes": []
+   "quotes": [],
+   "cat": "Food & drinks",
+   "payments": [
+    {
+     "amt": 140000,
+     "note": "Cake"
+    },
+    {
+     "amt": 209000,
+     "note": "Ice cream"
+    }
+   ]
   },
   {
    "id": "s23",
@@ -170,36 +303,72 @@
    "group": "both",
    "pending": false,
    "ts": 18,
-   "quotes": []
+   "quotes": [],
+   "cat": "Kids",
+   "payments": [
+    {
+     "amt": 86500,
+     "note": "Party costumes"
+    }
+   ]
   },
   {
-   "id":"s24",
-   "name":"Ice Cream for Kids",
-   "emoji":"🍦",
-   "budget":200000,
-   "group":"kids",
-   "pending":false,
-   "ts":19,
-   "quotes":[]
+   "id": "s25",
+   "name": "Water",
+   "emoji": "💧",
+   "budget": 46000,
+   "group": "both",
+   "pending": false,
+   "ts": 20,
+   "quotes": [],
+   "cat": "Food & drinks",
+   "payments": [
+    {
+     "amt": 45600,
+     "note": "Water"
+    }
+   ]
   },
   {
- "id":"s25",
-   "name":"Water",
-   "emoji":"💧",
-   "budget":46000,
-   "group":"both",
-   "pending":false,
-   "ts":20,
-   "quotes":[]
-  },
-  {"id":"s26",
-   "name":"Miscellaneous",
-   "emoji":"🧾",
-   "budget":300000,
-   "group":"both",
-   "pending":false,
-   "ts":21,
-   "quotes":[]
+   "id": "s26",
+   "name": "Miscellaneous",
+   "emoji": "🧾",
+   "budget": 300000,
+   "group": "both",
+   "pending": false,
+   "ts": 21,
+   "quotes": [],
+   "cat": "Miscellaneous",
+   "payments": [
+    {
+     "amt": 137000,
+     "note": "Carpenter"
+    },
+    {
+     "amt": 10000,
+     "note": "Transportation"
+    },
+    {
+     "amt": 351000,
+     "note": "Generator diesel and servicing"
+    },
+    {
+     "amt": 50000,
+     "note": "Cleaners"
+    },
+    {
+     "amt": 25000,
+     "note": "Palm wine"
+    },
+    {
+     "amt": 65000,
+     "note": "Electrician / FM / Iya Dada"
+    },
+    {
+     "amt": 51400,
+     "note": "Disposable plates, cups and spoons"
+    }
+   ]
   }
  ],
  "text": {
@@ -208,15 +377,15 @@
   "lbl_kids": "Little Stars",
   "lbl_teens": "Teens",
   "lbl_both": "Everyone",
-  "nav_plan": "The Plan",
+  "nav_plan": "The Budget",
   "nav_chart": "Budget Chart",
   "nav_wall": "Wall of Stars",
   "hero_kick": "LagosHoms Ilupeju Estate · End of Year Thanksgiving Party",
-  "hero_say": "Adults, come dressed up in your best Adire. Be fashionable, get creative and have fun with it.",
+  "hero_say": "Thank you for celebrating with us. We hope you had a great time!",
   "cd_note": "Counting down to the Little Stars start",
   "cd_live": "The party is on. Come through!",
   "cd_none": "Countdown starts when the time is confirmed",
-  "save_kick": "Save the date",
+  "save_kick": "The day we had",
   "party_date": "19 December 2026",
   "time_adults": "5pm till mama calls",
   "time_kids": "12 noon to 5pm",
@@ -232,22 +401,22 @@
   "pick_teens": "Theme: Denim · 4pm to 8pm",
   "adults_kick": "The adults' party · Àdìrè Vibes",
   "adults_when_small": "Adults party",
-  "adults_lead": "Come in your best Adire. Be fashionable, get creative and have fun with it. Tap a card to wake it up.",
+  "adults_lead": "Adire, good food and great company till mama called. Tap a card to wake it up.",
   "kids_kick": "The children's party",
   "kids_h2": "Little Stars Zone",
   "kids_when_small": "Little Stars party",
-  "kids_lead": "Tap a card to wake it up.",
+  "kids_lead": "Bouncing castles, games and gifts for the Little Stars. Tap a card to wake it up.",
   "game_h3": "Adire Match",
   "game_lead": "Find the four matching pairs in as few tries as you can.",
   "shuffle_btn": "Shuffle again",
   "teens_kick": "The teenagers' party",
   "teens_h2": "Denim Zone",
   "teens_when_small": "Teen party",
-  "teens_when2": "Come in your best denim",
+  "teens_when2": "Denim day",
   "teens_patch": "Theme: Denim",
-  "teens_lead": "Come in your best denim. Tap a card to wake it up.",
-  "plan_h2": "Party Power Meter",
-  "plan_lead": "Every naira raised fills the meter. Tap any tile to see the budget and the vendor quotes for that part of the party.",
+  "teens_lead": "Denim, games and good food for the teens. Tap a card to wake it up.",
+  "plan_h2": "The Budget",
+  "plan_lead": "What we planned for each part of the party and what we actually spent. Tap a block for the details, or hover over it to see the breakdown.",
   "lvl_0": "Just getting started",
   "lvl_25": "Warming up",
   "lvl_50": "Halfway and rising",
@@ -260,21 +429,52 @@
   "stat_paid": "Paid to vendors",
   "pending": "Pending",
   "no_quotes": "No quotes yet",
-  "chart_h2": "Where the money goes",
+  "chart_h2": "How the budget was split",
   "chart_lead": "Tap a slice or a name to open that section.",
   "chart_pending_note": "Pending lines join the chart once they have a figure.",
   "wall_h2": "Wall of Stars",
-  "wall_lead": "Neighbours who have contributed so far. Thank you!",
+  "wall_lead": "Neighbours who made it happen. Thank you!",
   "wall_empty": "The first star goes here.",
   "foot_b": "LagosHoms Ilupeju Estate",
-  "foot_span": "End of Year Thanksgiving Party · 19 December 2026 · Recreation Center"
+  "foot_span": "Thank you for celebrating with us · 19 December 2026 · Recreation Center",
+  "nav_report": "Report",
+  "rep_kick": "After the party",
+  "rep_h2": "Party Report",
+  "rep_budget": "Planned budget",
+  "rep_received": "Received from {n} neighbours",
+  "rep_spent": "Spent on vendors",
+  "rep_left": "Balance left",
+  "rep_short": "Extra spent, not covered",
+  "rep_hl_left": "{bal} is left over.",
+  "rep_hl_short": "{bal} of extra spend is not covered by contributions.",
+  "rep_hl_even": "Every naira is accounted for.",
+  "rep_sub_over": "Spending ran {dif} over the planned budget.",
+  "rep_sub_under": "Spending came in {dif} under the planned budget.",
+  "rep_sub_even": "We spent exactly what we planned.",
+  "rep_more": "See every line",
+  "rep_col_budget": "Budget",
+  "rep_col_spent": "Spent",
+  "rep_over": "{x} over",
+  "rep_under": "{x} under",
+  "rep_extra": "Not in original budget",
+  "rep_bar_budget": "Budget",
+  "rep_bar_spent": "Spent",
+  "rep_note": "Received is the total contributed by neighbours. Spent is what was paid to vendors. Thank you, everyone.",
+  "tile_budget": "Budget",
+  "tile_spent": "Spent",
+  "tile_over": "{x} over budget",
+  "tile_under": "{x} under budget",
+  "tile_even": "On budget",
+  "done_title": "Thank you for coming!",
+  "done_text": "We hope you had fun. See how the money went in the report.",
+  "done_btn": "See the report"
  },
  "activities": {
   "adults": [
    [
     "🍛",
     "Food",
-    "Come hungry"
+    "Plenty to eat"
    ],
    [
     "🍹",
@@ -284,24 +484,24 @@
    [
     "🎤",
     "Karaoke",
-    "Take the mic"
+    "The mic never rested"
    ],
    [
     "🎲",
     "Games",
-    "Play to win"
+    "Games and prizes"
    ],
    [
     "🎶",
     "Music",
-    "Dance till mama calls"
+    "We danced till mama called"
    ]
   ],
   "kids": [
    [
     "🏰",
     "Bouncing castles",
-    "Jump till you drop"
+    "Jumped all afternoon"
    ],
    [
     "🎲",
@@ -311,7 +511,7 @@
    [
     "🎶",
     "Music",
-    "Dance moves welcome"
+    "Dance moves on show"
    ],
    [
     "🦸",
@@ -333,7 +533,7 @@
    [
     "🍔",
     "Food",
-    "Eat up"
+    "Plenty to eat"
    ],
    [
     "🥤",
@@ -348,7 +548,7 @@
    [
     "👖",
     "Denim",
-    "Wear your best"
+    "Denim looks all round"
    ]
   ]
  },
@@ -436,8 +636,7 @@
    "name": "Anonymous",
    "amount": 150000,
    "ts": 1794762050475
-  }
-  ,
+  },
   {
    "id": "d1794761950086",
    "name": "Giwa Wasiu",

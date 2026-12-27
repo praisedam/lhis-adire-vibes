@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>LagosHoms Ilupeju Estate End of Year Thanksgiving Party</title>
-<meta name="description" content="19 December 2026. Good vibes, great company and unforgettable memories. The plan, the flyers and the budget.">
+<meta name="description" content="Thank you for celebrating with us. See how the party went, the report and the budget.">
 <meta property="og:title" content="LagosHoms Ilupeju Estate End of Year Thanksgiving Party">
-<meta property="og:description" content="19 December 2026. Come in your best Adire.">
+<meta property="og:description" content="Thank you for celebrating with us. See how the party went.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lhis-adire-vibes.vercel.app/">
 <meta property="og:image" content="https://lhis-adire-vibes.vercel.app/og2.jpg">
@@ -150,7 +150,7 @@ section{padding-block:56px 0}
 .top{display:inline-block;background:var(--d3);color:#3a2800;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:2px 9px;border-radius:99px;margin-bottom:4px}
 .dn .top{display:inline-flex;align-items:center;gap:4px;color:#3a2800;font-size:11px}
 .st{width:20px;height:20px;flex:none;color:var(--d3)}.top .st{width:12px;height:12px;color:#3a2800}
-.dn .nm{display:flex;align-items:center;gap:8px}
+.dn .nm{display:flex;align-items:center;gap:8px}.st.paid{color:#6fa88a}.dn em{font-style:normal;font-size:12px;font-weight:700;color:var(--mut);margin-left:6px}
 .twk{display:inline-flex;gap:4px;margin-left:6px}.twk .st{width:18px;height:18px;animation:tw 2.6s ease-in-out infinite}
 .twk .st:nth-child(2){animation-delay:.3s}.twk .st:nth-child(3){animation-delay:.6s}.twk .st:nth-child(4){animation-delay:.9s}.twk .st:nth-child(5){animation-delay:1.2s}
 @keyframes tw{50%{transform:scale(.7) rotate(20deg);opacity:.6}}
@@ -173,6 +173,31 @@ input,select{font:inherit;padding:9px 12px;border-radius:12px;border:1.5px solid
 .empty{color:var(--mut);padding:18px;border:1.5px dashed rgba(31,42,92,.25);border-radius:18px;grid-column:1/-1;background:rgba(255,255,255,.7)}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.verdict{background:#fff;border-radius:20px;padding:18px 20px;margin:18px 0 0}
+.verdict b{display:block;font:800 clamp(22px,5.2vw,32px)/1.15 var(--fd);color:var(--ink)}.verdict span{display:block;margin-top:6px;color:var(--mut);font-size:16px}
+.rbars{display:grid;gap:12px;margin:20px 0 6px}
+.rb{background:#fff;border-radius:16px;padding:12px 16px}
+.rb .rt{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:baseline}.rb .rt b{font:800 17px var(--fd)}.rb .rt span{color:var(--mut);font-size:14px}
+.rb .bar{position:relative;height:12px;background:var(--bg);border-radius:99px;margin:8px 0 6px;overflow:hidden}.rb .bar i{position:absolute;left:0;top:0;bottom:0;background:var(--d);border-radius:99px}
+.rb .bar u{position:absolute;top:-2px;bottom:-2px;width:3px;background:var(--ink);opacity:.55;text-decoration:none}
+.rb .df{font-size:13px;font-weight:700}.rb .df.o{color:var(--d4)}.rb .df.u{color:#2f7d5b}
+.rdet{margin:12px 0 0}.rdet summary{cursor:pointer;font-weight:700;padding:10px 4px}
+.rl{display:grid;grid-template-columns:1fr 104px 104px 160px;gap:6px 10px;align-items:baseline;padding:9px 12px;background:#fff;border-radius:12px;margin-top:6px;font-size:14px;font-variant-numeric:tabular-nums}
+.rl b{font-weight:700}.rl .n{text-align:right;white-space:nowrap}.rl .o{color:var(--d4);font-weight:700}.rl .u{color:#2f7d5b;font-weight:700}.rl .x{color:var(--mut)}
+.rl.h{background:none;color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.08em;padding-bottom:0}
+@media(max-width:560px){.rl{grid-template-columns:1fr 1fr 1fr}.rl b{grid-column:1/-1}.rl .n{text-align:left}.rl.h{display:none}}
+.rnote{font-size:14px;margin:14px 0 0}
+.done{background:#fff;border:1px solid var(--line);border-radius:20px;padding:16px 18px;max-width:400px}.done strong{display:block;font:800 22px var(--fd);color:var(--ink)}.done p{margin:6px 0 12px;color:var(--mut)}.done a{display:inline-block;text-decoration:none}
+.tile .tb{display:flex;justify-content:space-between;gap:8px;position:relative;z-index:1;font-variant-numeric:tabular-nums}.tile .tb span{color:var(--mut);font-size:14px}.tile .tb b{font-weight:700}
+.tile .stt{align-self:flex-start;background:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;position:relative;z-index:1}.stt.o{color:var(--d4)}.stt.u{color:#2f7d5b}
+.tile .meter.ov i{background:var(--d4)}
+#tip{position:fixed;z-index:60;left:0;top:0;background:var(--ink);color:#fff;border-radius:14px;padding:10px 14px;font-size:13px;max-width:300px;pointer-events:none;opacity:0;transition:opacity .12s}#tip.on{opacity:1}#tip b{display:block;margin-bottom:4px;font-size:13px}#tip div{display:flex;justify-content:space-between;gap:14px;padding:2px 0;font-variant-numeric:tabular-nums}
+@media(hover:none){#tip{display:none}}
+#plan>.meter,#plan>.lvl,#plan>.stats{display:none}
+.done a{margin:0 8px 8px 0}
+
+
+#rpStats{grid-template-columns:repeat(2,1fr)}@media(min-width:900px){#rpStats{grid-template-columns:repeat(4,1fr)}}
 </style>
 </head>
 <body>
@@ -186,12 +211,13 @@ input,select{font:inherit;padding:9px 12px;border-radius:12px;border:1.5px solid
 <symbol id="m-dia" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><path d="M20 3L37 20 20 37 3 20Z"/><path d="M20 12L28 20 20 28 12 20Z"/></g></symbol>
 </defs></svg>
 
-<nav><div class="w"><b><svg class="ic"><use href="#m-ring"/></svg><span id="navt">Àdìrè Vibes</span></b><div class="links"><a href="#adults" data-t="lbl_adults"></a><a href="#little" data-t="lbl_kids"></a><a href="#teens" data-t="lbl_teens"></a><a href="#plan" data-t="nav_plan"></a><a href="#chart" data-t="nav_chart"></a><a href="#wall" data-t="nav_wall"></a></div></div></nav>
+<nav><div class="w"><b><svg class="ic"><use href="#m-ring"/></svg><span id="navt">Àdìrè Vibes</span></b><div class="links"><a href="#adults" data-t="lbl_adults"></a><a href="#little" data-t="lbl_kids"></a><a href="#teens" data-t="lbl_teens"></a><a href="#report" data-t="nav_report"></a><a href="#plan" data-t="nav_plan"></a><a href="#chart" data-t="nav_chart"></a><a href="#wall" data-t="nav_wall"></a></div></div></nav>
 <aside class="rail" aria-label="Sections">
 <a href="#top" class="c0" aria-label="Top"><svg class="ic"><use href="#m-dia"/></svg><span>Top</span></a>
 <a href="#adults" class="c4"><svg class="ic"><use href="#m-wave"/></svg><span data-t="lbl_adults"></span></a>
 <a href="#little" class="c2"><svg class="ic"><use href="#m-cross"/></svg><span data-t="lbl_kids"></span></a>
 <a href="#teens" class="den"><svg class="ic"><use href="#m-zig"/></svg><span data-t="lbl_teens"></span></a>
+<a href="#report" class="c3"><svg class="ic"><use href="#m-dia"/></svg><span data-t="nav_report"></span></a>
 <a href="#plan" class="c1"><svg class="ic"><use href="#m-ring"/></svg><span data-t="nav_plan"></span></a>
 <a href="#chart" class="c0"><svg class="ic"><use href="#m-dots"/></svg><span data-t="nav_chart"></span></a>
 <a href="#wall" class="c3"><svg class="ic"><use href="#m-star"/></svg><span data-t="nav_wall"></span></a>
@@ -214,7 +240,7 @@ input,select{font:inherit;padding:9px 12px;border-radius:12px;border:1.5px solid
 <div class="it"><b data-t="lbl_kids"></b><span data-t="time_kids"></span></div>
 <div class="it"><b data-t="lbl_teens"></b><span data-t="time_teens"></span></div>
 <div class="it"><b data-t="venue_label"></b><span data-t="venue"></span></div>
-<div class="rsvp"><span style="font-weight:700" data-t="rsvp_label"></span><code id="ph" data-t="phone"></code><button class="btn gold sm" id="cp" data-t="copy_btn"></button></div>
+
 </div></div>
 </header>
 
@@ -248,6 +274,13 @@ input,select{font:inherit;padding:9px 12px;border-radius:12px;border:1.5px solid
 <div class="acts" id="acts-t"></div>
 </div><div class="flb" id="fl-teens"></div></div></div></section>
 
+<section id="report"><div class="panel c5"><div class="sh"><span class="bd" style="background:#fff"><svg class="ic"><use href="#m-dia"/></svg></span><div><div class="kick" data-t="rep_kick"></div><h2 data-t="rep_h2"></h2></div></div>
+<div class="verdict" id="rpV"></div>
+<div class="stats" id="rpStats"></div>
+<div class="rbars" id="rpBars"></div>
+<details class="rdet"><summary data-t="rep_more"></summary><div id="rpRows"></div></details>
+<p class="lead rnote" data-t="rep_note"></p></div></section>
+
 <section id="plan"><div class="sh c1"><span class="bd"><svg class="ic"><use href="#m-ring"/></svg></span><h2 data-t="plan_h2"></h2></div><p class="lead" data-t="plan_lead"></p>
 <div class="meter" role="progressbar" aria-label="Funds raised"><i id="mt"></i></div><div class="lvl" id="lvl"></div>
 <div class="stats" id="stats"></div>
@@ -269,11 +302,13 @@ input,select{font:inherit;padding:9px 12px;border-radius:12px;border:1.5px solid
 <div class="fbar"><button class="btn gold" id="edit" hidden>Edit mode</button></div>
 <div class="modal" id="mod"><div class="box" id="box"></div></div>
 <div class="toast" id="toast" role="status"></div>
+<div id="tip" role="tooltip"></div>
 
 <script>
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let TXT={"lbl_all": "All", "lbl_adults": "Adults", "lbl_kids": "Little Stars", "lbl_teens": "Teens", "lbl_both": "Everyone", "nav_plan": "The Plan", "nav_chart": "Budget Chart", "nav_wall": "Wall of Stars", "hero_kick": "LagosHoms Ilupeju Estate · End of Year Thanksgiving Party", "hero_say": "Adults, come dressed up in your best Adire. Be fashionable, get creative and have fun with it.", "cd_note": "Counting down to the Little Stars start", "cd_live": "The party is on. Come through!", "cd_none": "Countdown starts when the time is confirmed", "save_kick": "Save the date", "party_date": "19 December 2026", "time_adults": "5pm till mama calls", "time_kids": "12 noon to 5pm", "time_teens": "4pm to 8pm", "venue_label": "Venue", "venue": "Recreation Center", "rsvp_label": "RSVP", "phone": "+234 809 466 1043", "copy_btn": "Copy", "copy_done": "Number copied", "pick_adults": "Àdìrè Vibes · 5pm till mama calls", "pick_kids": "Bouncing castles · 12 noon to 5pm", "pick_teens": "Theme: Denim · 4pm to 8pm", "adults_kick": "The adults' party · Àdìrè Vibes", "adults_when_small": "Adults party", "adults_lead": "Come in your best Adire. Be fashionable, get creative and have fun with it. Tap a card to wake it up.", "kids_kick": "The children's party", "kids_h2": "Little Stars Zone", "kids_when_small": "Little Stars party", "kids_lead": "Tap a card to wake it up.", "game_h3": "Adire Match", "game_lead": "Find the four matching pairs in as few tries as you can.", "shuffle_btn": "Shuffle again", "teens_kick": "The teenagers' party", "teens_h2": "Denim Zone", "teens_when_small": "Teen party", "teens_when2": "Come in your best denim", "teens_patch": "Theme: Denim", "teens_lead": "Come in your best denim. Tap a card to wake it up.", "plan_h2": "Party Power Meter", "plan_lead": "Every naira raised fills the meter. Tap any tile to see the budget and the vendor quotes for that part of the party.", "lvl_0": "Just getting started", "lvl_25": "Warming up", "lvl_50": "Halfway and rising", "lvl_75": "Almost there!", "lvl_100": "Fully funded. Let us party!", "stat_target": "Target so far", "stat_raised": "Raised ({pct}% of target)", "stat_left": "Still to raise", "stat_above": "Above target", "stat_paid": "Paid to vendors", "pending": "Pending", "no_quotes": "No quotes yet", "chart_h2": "Where the money goes", "chart_lead": "Tap a slice or a name to open that section.", "chart_pending_note": "Pending lines join the chart once they have a figure.", "wall_h2": "Wall of Stars", "wall_lead": "Neighbours who have contributed so far. Thank you!", "wall_empty": "The first star goes here.", "foot_b": "LagosHoms Ilupeju Estate", "foot_span": "End of Year Thanksgiving Party · 19 December 2026 · Recreation Center"},ACT={"adults": [["🍛", "Food", "Come hungry"], ["🍹", "Drinks", "Plenty to sip"], ["🎤", "Karaoke", "Take the mic"], ["🎲", "Games", "Play to win"], ["🎶", "Music", "Dance till mama calls"]], "kids": [["🏰", "Bouncing castles", "Jump till you drop"], ["🎲", "Games", "Prizes for the winners"], ["🎶", "Music", "Dance moves welcome"], ["🦸", "Characters", "Fun faces walking around"], ["🍽️", "Food and drinks", "Snacks and sips"], ["🎁", "A gift for every child", "120 kids, one gift each"]], "teens": [["🍔", "Food", "Eat up"], ["🥤", "Drinks", "Stay hydrated"], ["🎮", "Games and more", "Play, laugh, repeat"], ["👖", "Denim", "Wear your best"]]};
+const REPDEF={"nav_report": "Report", "rep_kick": "After the party", "rep_h2": "Party Report", "rep_budget": "Planned budget", "rep_received": "Received from {n} neighbours", "rep_spent": "Spent on vendors", "rep_left": "Balance left", "rep_short": "Extra spent, not covered", "rep_hl_left": "{bal} is left over.", "rep_hl_short": "{bal} of extra spend is not covered by contributions.", "rep_hl_even": "Every naira is accounted for.", "rep_sub_over": "Spending ran {dif} over the planned budget.", "rep_sub_under": "Spending came in {dif} under the planned budget.", "rep_sub_even": "We spent exactly what we planned.", "rep_more": "See every line", "rep_col_budget": "Budget", "rep_col_spent": "Spent", "rep_over": "{x} over", "rep_under": "{x} under", "rep_extra": "Not in original budget", "rep_bar_budget": "Budget", "rep_bar_spent": "Spent", "rep_note": "Received is the total contributed by neighbours. Spent is what was paid to vendors. Thank you, everyone.", "tile_budget": "Budget", "tile_spent": "Spent", "tile_over": "{x} over budget", "tile_under": "{x} under budget", "tile_even": "On budget", "done_title": "The party is done!", "done_text": "Thank you for celebrating with us. See how it all went in the report.", "done_btn": "See the report"};
+let TXT={...REPDEF,"lbl_all": "All", "lbl_adults": "Adults", "lbl_kids": "Little Stars", "lbl_teens": "Teens", "lbl_both": "Everyone", "nav_plan": "The Plan", "nav_chart": "Budget Chart", "nav_wall": "Wall of Stars", "hero_kick": "LagosHoms Ilupeju Estate · End of Year Thanksgiving Party", "hero_say": "Adults, come dressed up in your best Adire. Be fashionable, get creative and have fun with it.", "cd_note": "Counting down to the Little Stars start", "cd_live": "The party is on. Come through!", "cd_none": "Countdown starts when the time is confirmed", "save_kick": "Save the date", "party_date": "19 December 2026", "time_adults": "5pm till mama calls", "time_kids": "12 noon to 5pm", "time_teens": "4pm to 8pm", "venue_label": "Venue", "venue": "Recreation Center", "rsvp_label": "RSVP", "phone": "+234 809 466 1043", "copy_btn": "Copy", "copy_done": "Number copied", "pick_adults": "Àdìrè Vibes · 5pm till mama calls", "pick_kids": "Bouncing castles · 12 noon to 5pm", "pick_teens": "Theme: Denim · 4pm to 8pm", "adults_kick": "The adults' party · Àdìrè Vibes", "adults_when_small": "Adults party", "adults_lead": "Come in your best Adire. Be fashionable, get creative and have fun with it. Tap a card to wake it up.", "kids_kick": "The children's party", "kids_h2": "Little Stars Zone", "kids_when_small": "Little Stars party", "kids_lead": "Tap a card to wake it up.", "game_h3": "Adire Match", "game_lead": "Find the four matching pairs in as few tries as you can.", "shuffle_btn": "Shuffle again", "teens_kick": "The teenagers' party", "teens_h2": "Denim Zone", "teens_when_small": "Teen party", "teens_when2": "Come in your best denim", "teens_patch": "Theme: Denim", "teens_lead": "Come in your best denim. Tap a card to wake it up.", "plan_h2": "Party Power Meter", "plan_lead": "Every naira raised fills the meter. Tap any tile to see the budget and the vendor quotes for that part of the party.", "lvl_0": "Just getting started", "lvl_25": "Warming up", "lvl_50": "Halfway and rising", "lvl_75": "Almost there!", "lvl_100": "Fully funded. Let us party!", "stat_target": "Target so far", "stat_raised": "Raised ({pct}% of target)", "stat_left": "Still to raise", "stat_above": "Above target", "stat_paid": "Paid to vendors", "pending": "Pending", "no_quotes": "No quotes yet", "chart_h2": "Where the money goes", "chart_lead": "Tap a slice or a name to open that section.", "chart_pending_note": "Pending lines join the chart once they have a figure.", "wall_h2": "Wall of Stars", "wall_lead": "Neighbours who have contributed so far. Thank you!", "wall_empty": "The first star goes here.", "foot_b": "LagosHoms Ilupeju Estate", "foot_span": "End of Year Thanksgiving Party · 19 December 2026 · Recreation Center"},ACT={"adults": [["🍛", "Food", "Come hungry"], ["🍹", "Drinks", "Plenty to sip"], ["🎤", "Karaoke", "Take the mic"], ["🎲", "Games", "Play to win"], ["🎶", "Music", "Dance till mama calls"]], "kids": [["🏰", "Bouncing castles", "Jump till you drop"], ["🎲", "Games", "Prizes for the winners"], ["🎶", "Music", "Dance moves welcome"], ["🦸", "Characters", "Fun faces walking around"], ["🍽️", "Food and drinks", "Snacks and sips"], ["🎁", "A gift for every child", "120 kids, one gift each"]], "teens": [["🍔", "Food", "Eat up"], ["🥤", "Drinks", "Stay hydrated"], ["🎮", "Games and more", "Play, laugh, repeat"], ["👖", "Denim", "Wear your best"]]};
 const tx=(k,v)=>String(TXT[k]??"").replace(/\{(\w+)\}/g,(m,x)=>v&&x in v?v[x]:m);
 function applyText(){document.querySelectorAll("[data-t]").forEach(e=>{const t=tx(e.dataset.t);if(e.textContent!==t)e.textContent=t})}
 const N=n=>"₦"+Math.round(n||0).toLocaleString("en-NG");
@@ -288,14 +323,11 @@ const grp=g=>secs.filter(s=>(s.group||"both")===g);
 function toast(m){const t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove("on"),2600)}
 function sure(key,msg){if(arm===key){arm=null;return true}arm=key;toast(msg||"Tap again to confirm");clearTimeout(sure.t);sure.t=setTimeout(()=>arm=null,3000);return false}
 function boom(x,y){const g=["○","✕","●","◇","✦"],c=["#2b3a82","#dfa22b","#2f8f8a","#d56a52","#8a3f6e"];for(let i=0;i<14;i++){const d=document.createElement("div");d.className="cf";d.textContent=g[i%5];d.style.left=x+"px";d.style.top=y+"px";d.style.color=c[i%5];d.style.setProperty("--x",(Math.random()*240-120)+"px");d.style.setProperty("--y",(Math.random()*-200-20)+"px");document.body.appendChild(d);setTimeout(()=>d.remove(),1300)}}
-function tick(){const el=$("cd");if(!cfg.date){el.innerHTML="";$("dt").textContent=tx("cd_none");return}
-const t=new Date(cfg.date)-Date.now(),v=Math.max(0,t);
-el.innerHTML=[["Days",v/864e5],["Hours",v/36e5%24],["Mins",v/6e4%60],["Secs",v/1e3%60]].map(([l,n])=>`<div><b>${Math.floor(n)}</b><span>${l}</span></div>`).join("");
-$("dt").textContent=t>0?tx("cd_note"):tx("cd_live")}
+function tick(){const el=$("cd"),k=["done_title","done_text","done_btn"].map(x=>tx(x)).join("|");if(el.dataset.k!==k){el.dataset.k=k;el.innerHTML=`<aside class="done"><strong>${esc(tx("done_title"))}</strong><p>${esc(tx("done_text"))}</p><a class="btn gold" href="#report">${esc(tx("done_btn"))}</a></aside>`}$("dt").textContent=""}
 setInterval(tick,1000);
 const flyBox=(k,label)=>{const id=flyers[k];return `${id?`<button class="flimg" data-fly="${k}" aria-label="Enlarge the ${label} flyer"><img src="${esc(id)}" alt="${label} party flyer" loading="lazy"></button>`:`<div class="flph">The ${label} flyer is coming soon.</div>`}${edit?`<label class="up">${id?"Replace":"Upload"} flyer<input type="file" accept="image/*" data-flyfile="${k}" hidden></label>`:""}`};
 function render(){
-applyText();if(!render.a){render.a=1;mkActs("acts-a",ACT.adults,["c0","c1","c3","c2","c4"]);mkActs("acts",ACT.kids,["c0","c1","c3","c4","c5","c2"]);mkActs("acts-t",ACT.teens,["den"])}
+applyText();const ak=JSON.stringify(ACT);if(render.a!==ak){render.a=ak;mkActs("acts-a",ACT.adults,["c0","c1","c3","c2","c4"]);mkActs("acts",ACT.kids,["c0","c1","c3","c4","c5","c2"]);mkActs("acts-t",ACT.teens,["den"])}
 $("navt").textContent=cfg.title||"Àdìrè Vibes";$("ttl").textContent=cfg.title||"Àdìrè Vibes";if(cfg.tagline)$("tag").textContent=cfg.tagline;document.title=cfg.title||"Àdìrè Vibes";tick();
 const T=total(),R=raised(),pc=T?Math.min(100,R/T*100):0;
 $("mt").style.width=pc+"%";
@@ -305,22 +337,38 @@ $("stats").innerHTML=`<div class="stat"><b>${N(T)}</b><small>${esc(tx("stat_targ
 $("filters").innerHTML=["all","adults","kids","teens","both"].map(k=>`<button class="fl" data-fl="${k}" aria-pressed="${flt===k}">${esc(tx("lbl_"+k))}</button>`).join("");
 const vis=secs.filter(s=>flt==="all"||(s.group||"both")===flt);
 $("tiles").innerHTML=vis.map(s=>{const sp=spent(s),p=s.budget?Math.min(100,sp/s.budget*100):0,pd=s.pending&&!s.budget;
-return`<button class="tile c${secs.indexOf(s)%6} ${pd?"pd":""}" data-id="${esc(s.id)}"><span class="em">${esc(s.emoji||"🎁")}</span><span class="tg">${GL[s.group]||GL.both}</span><h3>${esc(s.name)}</h3>${pd?`<span class="pend">${esc(tx("pending"))}</span>`:`<span class="amt">${N(s.budget)}</span><span class="meter"><i style="width:${p}%;transition:none"></i></span>`}${paid(s)?`<small style="position:relative;z-index:1;font-weight:700">Paid ${N(paid(s))} · Left ${N(Math.max(0,basis(s)-paid(s)))}</small>`:""}<small style="color:var(--mut);position:relative;z-index:1">${(s.quotes||[]).length?(s.quotes.length+" quote(s)"):tx("no_quotes")}</small></button>`}).join("")||`<div class="empty">Nothing here yet.</div>`;
+return`<button class="tile c${secs.indexOf(s)%6} ${pd?"pd":""}" data-id="${esc(s.id)}"${(s.payments||[]).length>1?' data-tip="1"':""}><span class="em">${esc(s.emoji||"🎁")}</span><span class="tg">${GL[s.group]||GL.both}</span><h3>${esc(s.name)}</h3>${pd?`<span class="pend">${esc(tx("pending"))}</span>`:paid(s)?`<div class="tb"><span>${esc(tx("tile_budget"))}</span><b>${N(s.budget)}</b></div><div class="tb"><span>${esc(tx("tile_spent"))}</span><b>${N(paid(s))}</b></div><span class="meter ${paid(s)>s.budget?"ov":""}"><i style="width:${s.budget?Math.min(100,paid(s)/s.budget*100):100}%;transition:none"></i></span><span class="stt ${paid(s)>s.budget?"o":paid(s)<s.budget?"u":""}">${esc(paid(s)>s.budget?tx("tile_over",{x:N(paid(s)-s.budget)}):paid(s)<s.budget?tx("tile_under",{x:N(s.budget-paid(s))}):tx("tile_even"))}</span>`:`<span class="amt">${N(s.budget)}</span><span class="meter"><i style="width:${p}%;transition:none"></i></span><small style="color:var(--mut);position:relative;z-index:1">${(s.quotes||[]).length?(s.quotes.length+" quote(s)"):tx("no_quotes")}</small>`}</button>`}).join("")||`<div class="empty">Nothing here yet.</div>`;
 $("fl-adults").innerHTML=flyBox("adults","adults");$("fl-kids").innerHTML=flyBox("kids","children");$("fl-teens").innerHTML=flyBox("teens","teens");
 let a=-Math.PI/2,paths="";const r=100,c=110,live=secs.filter(s=>s.budget>0);
 live.forEach((s,i)=>{const f=s.budget/T,b=a+f*2*Math.PI*0.9999,L=f>.5?1:0;
 paths+=`<path data-id="${esc(s.id)}" style="fill:${COL[i%12]}" d="M${c+r*Math.cos(a)} ${c+r*Math.sin(a)} A${r} ${r} 0 ${L} 1 ${c+r*Math.cos(b)} ${c+r*Math.sin(b)} L${c+55*Math.cos(b)} ${c+55*Math.sin(b)} A55 55 0 ${L} 0 ${c+55*Math.cos(a)} ${c+55*Math.sin(a)}Z"/>`;a=b});
 $("dn").innerHTML=(paths||`<circle cx="110" cy="110" r="78" fill="none" stroke="var(--line)" stroke-width="45"/>`)+`<text x="110" y="106" text-anchor="middle" style="fill:var(--mut)" font-size="13">Total</text><text x="110" y="126" text-anchor="middle" style="fill:var(--ink)" font-size="14" font-weight="700">${N(T)}</text>`;
 $("leg").innerHTML=live.map((s,i)=>`<button data-id="${esc(s.id)}"><i style="background:${COL[i%12]}"></i><span>${esc(s.name)}: ${N(s.budget)} (${(s.budget/T*100).toFixed(0)}%)</span></button>`).join("")+(secs.some(s=>!s.budget)?`<p style="color:var(--mut);font-size:14px;margin:10px 0 0">${esc(tx("chart_pending_note"))}</p>`:"");
-$("donors").innerHTML=dons.map((d,i)=>`<div class="dn" style="animation-delay:${i*.05}s"><div class="nm"><svg class="st"><use href="#m-star"/></svg><b>${esc(d.name)}</b></div><span>${N(d.amount)}</span>${canEdit&&recs[d.id]?`<br><a href="/_blob/${esc(recs[d.id])}" target="_blank" rel="noopener" style="color:var(--d1);font-size:13px">View receipt</a>`:""}${edit?` <button class="btn sm ghost" data-deld="${esc(d.id)}">Remove</button>`:""}</div>`).join("")||`<div class="empty">${esc(tx("wall_empty"))}</div>`;
+$("donors").innerHTML=dons.map((d,i)=>`<div class="dn" style="animation-delay:${i*.05}s"><div class="nm"><svg class="st${d.paid?" paid":""}"><use href="#m-star"/></svg><b>${esc(d.name)}</b></div><span>${N(d.amount)}</span>${canEdit?`<em>${d.paid?"Paid":"Pledged"}</em>`:""}${canEdit&&recs[d.id]?`<br><a href="/_blob/${esc(recs[d.id])}" target="_blank" rel="noopener" style="color:var(--d1);font-size:13px">View receipt</a>`:""}${edit?` <button class="btn sm ghost" data-paid="${esc(d.id)}">${d.paid?"Mark pledged":"Mark paid"}</button> <button class="btn sm ghost" data-deld="${esc(d.id)}">Remove</button>`:""}</div>`).join("")||`<div class="empty">${esc(tx("wall_empty"))}</div>`;
+renderReport();
 ["admSec","admDon","admSet"].forEach(k=>$(k).hidden=!edit);
 $("edit").textContent=edit?"Done editing":"Edit mode";
 if(openId)showSec(openId)}
+function renderReport(){
+const T=total(),R=raised(),SP=secs.reduce((a,s)=>a+paid(s),0),bal=R-SP,over=SP-T;
+$("rpStats").innerHTML=`<div class="stat"><b>${N(T)}</b><small>${esc(tx("rep_budget"))}</small></div><div class="stat"><b>${N(R)}</b><small>${esc(tx("rep_received",{n:dons.length}))}</small></div><div class="stat"><b>${N(SP)}</b><small>${esc(tx("rep_spent"))}</small></div><div class="stat"><b>${N(Math.abs(bal))}</b><small>${esc(tx(bal>=0?"rep_left":"rep_short"))}</small></div>`;
+$("rpV").innerHTML=`<b>${esc(tx(bal>0?"rep_hl_left":bal<0?"rep_hl_short":"rep_hl_even",{bal:N(Math.abs(bal))}))}</b><span>${esc(tx(over>0?"rep_sub_over":over<0?"rep_sub_under":"rep_sub_even",{dif:N(Math.abs(over))}))}</span>`;
+const cats={};secs.forEach(s=>{const c=s.cat||"Other",o=cats[c]||(cats[c]={n:c,b:0,p:0});o.b+=+s.budget||0;o.p+=paid(s)});
+const cl=Object.values(cats).filter(c=>c.b||c.p).sort((a,b)=>b.p-a.p),mx=Math.max(1,...cl.map(c=>Math.max(c.b,c.p)));
+const dif=(b,p)=>p>b?`<span class="df o">${esc(tx("rep_over",{x:N(p-b)}))}</span>`:p<b?`<span class="df u">${esc(tx("rep_under",{x:N(b-p)}))}</span>`:"";
+$("rpBars").innerHTML=cl.map((c,i)=>`<div class="rb c${i%6}"><div class="rt"><b>${esc(c.n)}</b><span>${esc(tx("rep_bar_spent"))} ${N(c.p)} · ${esc(tx("rep_bar_budget"))} ${N(c.b)}</span></div><div class="bar"><i style="width:${c.p/mx*100}%"></i><u style="left:calc(${c.b/mx*100}% - 1px)"></u></div>${dif(c.b,c.p)}</div>`).join("");
+const rows=secs.filter(s=>paid(s)||s.budget).sort((a,b)=>paid(b)-paid(a));
+$("rpRows").innerHTML=`<div class="rl h"><span></span><span class="n">${esc(tx("rep_col_budget"))}</span><span class="n">${esc(tx("rep_col_spent"))}</span><span class="n"></span></div>`+rows.map(s=>{const b=+s.budget||0,p=paid(s),d=!b?`<span class="x">${esc(tx("rep_extra"))}</span>`:p>b?`<span class="o">${esc(tx("rep_over",{x:N(p-b)}))}</span>`:p<b?`<span class="u">${esc(tx("rep_under",{x:N(b-p)}))}</span>`:"";return`<div class="rl"><b>${esc(s.emoji||"")} ${esc(s.name)}</b><span class="n">${b?N(b):"-"}</span><span class="n">${N(p)}</span><span class="n">${d}</span></div>`}).join("");
+}
+const tip=()=>$("tip");
+document.addEventListener("mouseover",e=>{const t=e.target.closest&&e.target.closest("[data-tip]");if(!t){tip().classList.remove("on");return}const s=secs.find(x=>x.id===t.dataset.id);if(!s)return;tip().innerHTML=`<b>${esc(s.name)}</b>`+(s.payments||[]).map(p=>`<div><span>${esc(p.note||"Payment")}</span><span>${N(p.amt)}</span></div>`).join("")+`<div style="border-top:1px solid rgba(255,255,255,.3);margin-top:4px;padding-top:4px"><b style="margin:0">Total</b><b style="margin:0">${N(paid(s))}</b></div>`;tip().classList.add("on")});
+document.addEventListener("mousemove",e=>{const t=tip();if(!t.classList.contains("on"))return;const w=t.offsetWidth,h=t.offsetHeight;t.style.left=Math.min(innerWidth-w-8,e.clientX+16)+"px";t.style.top=(e.clientY+h+24>innerHeight?e.clientY-h-12:e.clientY+18)+"px"});
+document.addEventListener("click",()=>tip().classList.remove("on"));
 function showSec(id){const s=secs.find(x=>x.id===id);if(!s){$("mod").classList.remove("on");return}openId=id;const sp=spent(s),pd=paid(s),bs=basis(s);
-$("box").innerHTML=`<div style="text-align:center" class="c${secs.indexOf(s)%6}"><span style="width:84px;height:84px;border-radius:50%;background:var(--t);display:grid;place-items:center;font-size:44px;margin:0 auto">${esc(s.emoji||"🎁")}</span><div class="kick" style="margin-top:10px">${GL[s.group]||GL.both}</div><h2>${esc(s.name)}</h2><p class="lead" style="margin:8px auto 14px">${s.pending&&!s.budget?"Pending. No figure yet.":`Budget ${N(s.budget)} · Chosen ${N(sp)} · ${s.budget?((sp/s.budget)*100).toFixed(0):0}% used`}${s.desc?`<br>${esc(s.desc)}`:""}</p></div>
-${(s.quotes||[]).map((q,i)=>`<div class="q ${q.pick?"pick":""}"><div><b>${esc(q.vendor)}</b><br><small>${esc(q.note||"")}</small></div><div style="text-align:right"><b>${N(q.amount)}</b>${q.pick?"<br><small>Chosen</small>":""}${edit?`<br><button class="btn sm ghost" data-pick="${i}">${q.pick?"Unpick":"Pick"}</button> <button class="btn sm ghost" data-delq="${i}">Remove</button>`:""}</div></div>`).join("")||"<p class='lead' style='text-align:center'>No quotes yet. Check back soon.</p>"}
-<div class="kick" style="margin:18px 0 6px">Payments to vendor</div>
-<div class="when" style="margin:6px 0"><div style="background:var(--bg)"><b>${N(pd)}</b><small>Paid so far</small></div><div style="background:var(--bg)"><b>${N(Math.max(0,bs-pd))}</b><small>Left to pay</small></div></div>
+$("box").innerHTML=`<div style="text-align:center" class="c${secs.indexOf(s)%6}"><span style="width:84px;height:84px;border-radius:50%;background:var(--t);display:grid;place-items:center;font-size:44px;margin:0 auto">${esc(s.emoji||"🎁")}</span><div class="kick" style="margin-top:10px">${GL[s.group]||GL.both}</div><h2>${esc(s.name)}</h2><p class="lead" style="margin:8px auto 14px">${s.pending&&!s.budget?"Pending. No figure yet.":`${pd?`Budget ${N(s.budget)} · Spent ${N(pd)}`:`Budget ${N(s.budget)} · Chosen ${N(sp)} · ${s.budget?((sp/s.budget)*100).toFixed(0):0}% used`}`}${s.desc?`<br>${esc(s.desc)}`:""}</p></div>
+${(s.quotes||[]).map((q,i)=>`<div class="q ${q.pick?"pick":""}"><div><b>${esc(q.vendor)}</b><br><small>${esc(q.note||"")}</small></div><div style="text-align:right"><b>${N(q.amount)}</b>${q.pick?"<br><small>Chosen</small>":""}${edit?`<br><button class="btn sm ghost" data-pick="${i}">${q.pick?"Unpick":"Pick"}</button> <button class="btn sm ghost" data-delq="${i}">Remove</button>`:""}</div></div>`).join("")||(pd?"":"<p class='lead' style='text-align:center'>No quotes yet. Check back soon.</p>")}
+<div class="kick" style="margin:18px 0 6px">Where it went</div>
+<div class="when" style="margin:6px 0"><div style="background:var(--bg)"><b>${N(pd)}</b><small>Spent so far</small></div><div style="background:var(--bg)"><b>${N(Math.max(0,bs-pd))}</b><small>Left to pay</small></div></div>
 <p class="lead" style="margin:0 0 8px;font-size:13px">Left to pay is measured against the ${sp?"chosen quote":"budget"}.</p>
 ${(s.payments||[]).map((p,i)=>`<div class="q"><div><b>${N(p.amt)}</b><br><small>${esc(p.note||"Payment")} · ${esc(p.date||"")}</small></div>${edit?`<button class="btn sm ghost" data-delp="${i}">Remove</button>`:""}</div>`).join("")||"<p class='lead' style='margin:4px 0'>No payments recorded yet.</p>"}
 ${bs&&pd>bs?`<p style="color:var(--d4);font-weight:700">Paid is more than the amount owed.</p>`:""}
@@ -355,6 +403,7 @@ else if(t.id==="addQ"){const s=secs.find(x=>x.id===openId),v=$("qv").value.trim(
 else if(t.id==="saveB"){await ref("sections",openId).update({budget:+$("eb").value||0,pending:$("ep").checked,group:$("eg").value});toast("Section updated")}
 else if(t.id==="delS"){if(sure("s"+openId,"Tap Delete section again to remove it")){const i=openId;openId=null;$("mod").classList.remove("on");await ref("sections",i).delete()}}
 else if(t.id==="closeM"||t===$("mod")){openId=null;$("mod").classList.remove("on")}
+else if(g("[data-paid]")){const id=g("[data-paid]").dataset.paid,d=dons.find(x=>x.id===id);if(d){const {id:_i,...rest}=d;await ref("donors",id).set({...rest,paid:!d.paid})}}
 else if(g("[data-deld]")){const id=g("[data-deld]").dataset.deld;if(sure("d"+id,"Tap Remove again to delete this record")){await ref("donors",id).delete();if(recs[id])await ref("receipts",id).delete()}}
 else if(g(".tile,.leg button,.ln,path[data-id]"))showSec(g("[data-id]").dataset.id);
 else if(t.id==="addSec"){const n=$("sn").value.trim();if(!n){toast("Add a name first");return}const id="s"+Date.now();await ref("sections",id).set({name:n,emoji:$("se").value||"🎁",budget:+$("sb").value||0,quotes:[],ts:Date.now(),group:$("sg").value,pending:$("sp").checked});["sn","se","sb"].forEach(k=>$(k).value="");toast("Section added")}
