@@ -200,8 +200,44 @@
    "cat": "Food & drinks",
    "payments": [
     {
-     "amt": 1417000,
+     "amt": 1200000,
      "note": "Cow"
+    },
+    {
+     "amt": 66000,
+     "note": "Cow food"
+    },
+    {
+     "amt": 4000,
+     "note": "Rope for tying the cow"
+    },
+    {
+     "amt": 10000,
+     "note": "Security payment for the cow"
+    },
+    {
+     "amt": 7000,
+     "note": "Carrier for the cow"
+    },
+    {
+     "amt": 20000,
+     "note": "Offloading of the cow"
+    },
+    {
+     "amt": 10000,
+     "note": "Delivery of cow food"
+    },
+    {
+     "amt": 55000,
+     "note": "Slaughtering of the cow"
+    },
+    {
+     "amt": 5000,
+     "note": "Vulcanizer to blow the cow"
+    },
+    {
+     "amt": 40000,
+     "note": "Transportation for the purchase of the cow"
     }
    ]
   },
@@ -346,7 +382,7 @@
     },
     {
      "amt": 10000,
-     "note": "Transportation"
+     "note": "Transportation for children’s gift"
     },
     {
      "amt": 138000,
@@ -374,7 +410,7 @@
     },
     {
      "amt": 51400,
-     "note": "Disposable plates, cups and spoons"
+     "note": "Disposable plates, cups, spoons and transportation"
     }
    ]
   }
