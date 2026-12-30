@@ -349,8 +349,8 @@
      "note": "Transportation"
     },
     {
-     "amt": 351000,
-     "note": "Generator diesel and servicing"
+     "amt": 138000,
+     "note": "Generator diesel"
     },
     {
      "amt": 50000,
@@ -362,7 +362,15 @@
     },
     {
      "amt": 65000,
-     "note": "Electrician / FM / Iya Dada"
+     "note": "Electrician"
+    },
+    {
+     "amt": 10000,
+     "note": "Facility Manager"
+    },
+    {
+     "amt": 30000,
+     "note": "Iya Dada"
     },
     {
      "amt": 51400,
